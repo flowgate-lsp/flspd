@@ -1,6 +1,6 @@
 module github.com/flowgate-lsp/flspd
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/GoWebProd/uuid7 v0.0.0-20230623091058-5f5954faed6a
@@ -9,7 +9,7 @@ require (
 	github.com/docker/docker v28.5.2+incompatible
 	github.com/docker/go-connections v0.8.2
 	github.com/flokiorg/flnd v0.2.5
-	github.com/flokiorg/go-flokicoin v0.26.3
+	github.com/flokiorg/go-flokicoin v0.26.4
 	github.com/flowgate-lsp/nostr-lsps5 v1.0.2
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
